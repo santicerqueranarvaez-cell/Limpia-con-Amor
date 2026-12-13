@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Limpia con Amor: catálogo y pedidos de productos de aseo.">
+  <title>Limpia con Amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/webp" href="imagenes/logo.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Limpia con Amor - Inicio">
+      <img src="imagenes/logo.webp" alt="Logo de Limpia con Amor">
+    </a>
+
+    <button class="menu-button" id="menuButton" aria-label="Abrir menú">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Productos</a>
+      <a href="#nosotros">Quiénes somos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="cart-button" id="openCart">🛒 Carrito <b id="cartCount">0</b></button>
+      <button class="admin-button" id="openLogin">Administrador</button>
+    </div>
+  </header>
+
+  <main id="storePage">
+
+    <!-- CARRUSEL PRINCIPAL DE INICIO -->
+    <section class="home-carousel" aria-label="Productos destacados">
+      <div class="home-slide active" style="--slide-image:url('imagenes/suavizante-floral.jpg')">
+        <div class="home-slide-copy"><span class="eyebrow">LIMPIA CON AMOR</span><h2>Un hogar limpio<br><em>comienza aquí</em></h2><p>Encuentra tus productos favoritos para cada rincón.</p><a class="primary-button" href="#catalogo">Ver catálogo →</a></div>
+      </div>
+      <div class="home-slide" style="--slide-image:url('imagenes/limpiador-desinfectante-amarillo.jpg')">
+        <div class="home-slide-copy"><span class="eyebrow">FRESCURA PARA TU HOGAR</span><h2>Limpieza que<br><em>se siente</em></h2><p>Productos para mantener tus espacios frescos y agradables.</p><a class="primary-button" href="#catalogo">Comprar ahora →</a></div>
+      </div>
+      <div class="home-slide" style="--slide-image:url('imagenes/lavaloza-liquido-limon.jpg')">
+        <div class="home-slide-copy"><span class="eyebrow">CUIDAMOS CADA DETALLE</span><h2>Todo para tu<br><em>día a día</em></h2><p>Haz tu pedido de forma fácil y rápida.</p><a class="primary-button" href="#catalogo">Descubrir productos →</a></div>
+      </div>
+      <button class="home-arrow home-prev" id="homePrev" aria-label="Anterior">‹</button>
+      <button class="home-arrow home-next" id="homeNext" aria-label="Siguiente">›</button>
+      <div class="home-dots" id="homeDots"><button class="active" aria-label="Diapositiva 1"></button><button aria-label="Diapositiva 2"></button><button aria-label="Diapositiva 3"></button></div>
+    </section>
+
+    <!-- INICIO -->
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <span class="eyebrow">UN HOGAR LIMPIO, UN HOGAR FELIZ</span>
+        <h1>Limpieza con amor<br><em>para cada rincón</em></h1>
+        <p>Encuentra productos de aseo para cuidar tus espacios y mantener cada lugar fresco y limpio.</p>
+        <a class="primary-button" href="#catalogo">Ver productos <span>→</span></a>
+        <div class="hero-points">
+          <span>✓ Atención cercana</span>
+          <span>✓ Productos para tu hogar</span>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Ilustración de productos de limpieza">
+        <div class="hero-circle"></div>
+        <div class="clean-bottle bottle-blue">✿<small>LIMPIEZA</small></div>
+        <div class="clean-bottle bottle-green">✦<small>FRESCURA</small></div>
+        <span class="sparkle sparkle-one">✧</span>
+        <span class="sparkle sparkle-two">✦</span>
+        <div class="hero-note">Pequeños detalles,<br><b>grandes cambios</b></div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="benefits">
+      <article><span>♡</span><div><b>Atención cercana</b><small>Estamos para ayudarte</small></div></article>
+      <article><span>✧</span><div><b>Variedad para tu hogar</b><small>Encuentra lo que necesitas</small></div></article>
+      <article><span>⌂</span><div><b>Compra fácil</b><small>Realiza tu pedido en minutos</small></div></article>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="section catalog-section" id="catalogo">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">NUESTRO CATÁLOGO</span>
+          <h2>Productos para cada necesidad</h2>
+          <p>Busca tus productos favoritos y agrégalos al carrito.</p>
+        </div>
+        <span class="heading-flower">✿</span>
+      </div>
+
+      <div class="catalog-tools">
+        <label class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="Buscar producto...">
+        </label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="Todos">Todos</button>
+          <button class="filter" data-category="Losa">Losa</button>
+          <button class="filter" data-category="Ropa">Ropa</button>
+          <button class="filter" data-category="Pisos">Pisos</button>
+          <button class="filter" data-category="Baños">Baños</button>
+          <button class="filter" data-category="Otros">Otros</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section class="about-section" id="nosotros">
+      <div class="about-art">✿</div>
+      <div>
+        <span class="eyebrow">CONÓCENOS</span>
+        <h2>Pequeño negocio,<br><em>grandes ganas de crecer</em></h2>
+        <p>Somos Limpia con Amor, un emprendimiento dedicado a ofrecer productos de aseo. Queremos ayudarte a mantener tus espacios limpios y agradables, con una atención cercana y amable.</p>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact-section" id="contacto">
+      <div>
+        <span class="eyebrow">ESTAMOS PARA AYUDARTE</span>
+        <h2>¿Tienes alguna pregunta?</h2>
+        <p>Realiza tu pedido o comunícate con nosotros.</p>
+      </div>
+      <div class="contact-card">
+        <span>✉</span>
+        <div>
+          <small>Correo del negocio</small>
+          <b id="storeEmailText">Configurar en el panel administrador</b>
+          <a id="contactEmailLink" href="#contacto">Enviar un mensaje →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <a class="brand footer-brand" href="#inicio" aria-label="Limpia con Amor - Inicio">
+      <img src="imagenes/logo.webp" alt="Logo de Limpia con Amor">
+    </a>
+    <p>© <span id="year"></span> Limpia con Amor. Todos los derechos reservados.</p>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+
+  <!-- VENTANA DEL CARRITO -->
+  <div class="overlay" id="cartWindow">
+    <aside class="drawer">
+      <div class="drawer-heading">
+        <div><span class="eyebrow">TU COMPRA</span><h2>Mi carrito</h2></div>
+        <button class="close-button" data-close="cartWindow">×</button>
+      </div>
+      <div class="cart-list" id="cartItems"></div>
+      <div class="cart-bottom">
+        <div class="total-line"><span>Total estimado</span><b id="cartTotal">Por confirmar</b></div>
+        <button class="primary-button full-button" id="checkoutButton">Continuar con el pedido →</button>
+        <small>El valor se calcula con los precios configurados por la tienda.</small>
+      </div>
+    </aside>
+  </div>
+
+  <!-- FORMULARIO DEL PEDIDO -->
+  <div class="overlay" id="orderWindow">
+    <section class="modal">
+      <button class="close-button" data-close="orderWindow">×</button>
+      <span class="eyebrow">CASI TERMINAMOS</span>
+      <h2>Datos para tu pedido</h2>
+      <p>Completa tus datos para registrar el pedido.</p>
+      <form id="orderForm" class="form-grid">
+        <label>Nombre completo<input name="name" required></label>
+        <label>Correo electrónico<input type="email" name="email" required></label>
+        <label>Teléfono<input name="phone" required></label>
+        <label>Dirección<input name="address" required></label>
+        <label class="wide-field">Observaciones<textarea name="notes" rows="3" placeholder="Indicaciones adicionales (opcional)"></textarea></label>
+        <div class="order-summary wide-field" id="orderSummary"></div>
+        <button class="primary-button wide-field" type="submit">Registrar pedido</button>
+      </form>
+    </section>
+  </div>
+
+  <!-- CONFIRMACIÓN -->
+  <div class="overlay" id="successWindow">
+    <section class="modal success-modal">
+      <button class="close-button" data-close="successWindow">×</button>
+      <div class="success-icon">✓</div>
+      <h2>¡Pedido registrado!</h2>
+      <p id="successMessage">Tu pedido quedó guardado en esta página.</p>
+      <p class="small-note">El pedido queda guardado en este navegador y se prepara un correo para el negocio. Confirma el envío en Gmail.</p>
+      <button class="primary-button" data-close="successWindow">Aceptar</button>
+    </section>
+  </div>
+
+  <!-- INICIO DE SESIÓN DEL ADMINISTRADOR -->
+  <div class="overlay" id="loginWindow">
+    <section class="modal login-modal">
+      <button class="close-button" data-close="loginWindow">×</button>
+      <div class="login-icon">✿</div>
+      <span class="eyebrow">ACCESO ADMINISTRADOR</span>
+      <h2>Bienvenido</h2>
+      <p>Ingresa tus datos para administrar la tienda.</p>
+      <form id="loginForm">
+        <label>Usuario<input name="username" autocomplete="username" required></label>
+        <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+        <p class="error-message" id="loginError"></p>
+        <button class="primary-button full-button">Iniciar sesión</button>
+      </form>
+    </section>
+  </div>
+
+  <!-- PANEL DEL ADMINISTRADOR -->
+  <section class="admin-page" id="adminPage">
+
+    <header class="admin-header">
+      <a class="brand" href="#admin">
+        <span class="brand-icon">✿</span>
+        <span>Limpia <b>con Amor</b><small>PANEL ADMINISTRADOR</small></span>
+      </a>
+      <div class="admin-header-actions">
+        <span>Administrador</span>
+        <button class="secondary-button" id="logoutButton">Cerrar sesión</button>
+      </div>
+    </header>
+
+    <div class="admin-layout">
+
+      <!-- MENÚ DEL ADMINISTRADOR -->
+      <aside class="admin-menu">
+        <button class="admin-menu-button active" data-panel="dashboard">⌂ <span>Resumen</span></button>
+        <button class="admin-menu-button" data-panel="products">▦ <span>Productos</span></button>
+        <button class="admin-menu-button" data-panel="orders">▤ <span>Pedidos</span></button>
+        <button class="admin-menu-button" data-panel="reports">▥ <span>Ventas y reportes</span></button>
+        <button class="admin-menu-button" data-panel="settings">⚙ <span>Configuración</span></button>
+        <button class="back-store-button" id="backToStore">← <span>Volver a la tienda</span></button>
+      </aside>
+
+      <!-- RESUMEN -->
+      <div class="admin-content">
+
+        <section class="admin-panel active" id="panel-dashboard">
+          <span class="eyebrow">VISTA GENERAL</span>
+          <h1>Resumen de la tienda</h1>
+          <p class="admin-description">Aquí puedes revisar el movimiento de tu negocio.</p>
+
+          <div class="stats-grid">
+            <article class="stat-card"><small>Productos activos</small><b id="statProducts">0</b><span>En el catálogo</span></article>
+            <article class="stat-card"><small>Pedidos recibidos</small><b id="statOrders">0</b><span>Pedidos registrados</span></article>
+            <article class="stat-card"><small>Unidades vendidas</small><b id="statUnits">0</b><span>Pedidos no cancelados</span></article>
+            <article class="stat-card"><small>Ventas registradas</small><b id="statSales">$0</b><span>Según precios definidos</span></article>
+          </div>
+
+          <div class="admin-card">
+            <h3>Productos más vendidos</h3>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Producto</th><th>Unidades vendidas</th><th>Valor registrado</th></tr></thead>
+                <tbody id="dashboardBestSellers"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="admin-card">
+            <h3>Últimos pedidos</h3>
+            <div id="recentOrders" class="recent-list">Todavía no hay pedidos.</div>
+          </div>
+        </section>
+
+        <!-- ADMINISTRAR PRODUCTOS -->
+        <section class="admin-panel" id="panel-products">
+          <div class="panel-heading">
+            <div><span class="eyebrow">CATÁLOGO</span><h1>Administrar productos</h1><p class="admin-description">Agrega, modifica precios, edita o elimina productos.</p></div>
+            <button class="primary-button" id="addProductButton">＋ Agregar producto</button>
+          </div>
+          <div class="admin-card table-scroll">
+            <table>
+              <thead><tr><th>Producto</th><th>Categoría</th><th>Precio</th><th>Disponibilidad</th><th>Acciones</th></tr></thead>
+              <tbody id="productRows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- PEDIDOS -->
+        <section class="admin-panel" id="panel-orders">
+          <span class="eyebrow">COMPRAS</span>
+          <h1>Pedidos recibidos</h1>
+          <p class="admin-description">Consulta los datos de tus clientes y actualiza el estado de sus pedidos.</p>
+          <div class="admin-card table-scroll">
+            <table>
+              <thead><tr><th>Número</th><th>Cliente</th><th>Fecha</th><th>Total</th><th>Estado</th><th>Detalle</th></tr></thead>
+              <tbody id="orderRows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- REPORTES -->
+        <section class="admin-panel" id="panel-reports">
+          <span class="eyebrow">RESULTADOS DEL NEGOCIO</span>
+          <h1>Ventas y reportes</h1>
+          <p class="admin-description">Las ventas se cuentan cuando marcas un pedido como Pagado o Entregado.</p>
+          <div class="stats-grid">
+            <article class="stat-card"><small>Unidades vendidas</small><b id="reportUnits">0</b></article>
+            <article class="stat-card"><small>Valor de pedidos</small><b id="reportSales">$0</b></article>
+            <article class="stat-card"><small>Productos agotados</small><b id="reportUnavailable">0</b></article>
+            <article class="stat-card"><small>Pedidos cancelados</small><b id="reportCancelled">0</b></article>
+          </div>
+          <div class="admin-card">
+            <h3>Ventas por producto</h3>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Producto</th><th>Unidades</th><th>Valor vendido</th></tr></thead>
+                <tbody id="salesRows"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONFIGURACIÓN -->
+        <section class="admin-panel" id="panel-settings">
+          <span class="eyebrow">DATOS DEL NEGOCIO</span>
+          <h1>Configuración</h1>
+          <p class="admin-description">Escribe el correo al que deseas enviar los pedidos.</p>
+          <div class="admin-card settings-card">
+            <form id="settingsForm">
+              <label>Correo del negocio<input type="email" name="email" id="businessEmail" value="limpiaconamor@gmail.com" placeholder="tunegocio@gmail.com" required></label>
+              <button class="primary-button">Guardar correo</button>
+            </form>
+            <p class="small-note">Al registrar un pedido se preparará un correo dirigido a limpiaconamor@gmail.com. Para envío automático sin abrir Gmail se necesita configurar un servicio de correo externo.</p>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO PARA AGREGAR O EDITAR PRODUCTOS -->
+  <div class="overlay" id="productWindow">
+    <section class="modal">
+      <button class="close-button" data-close="productWindow">×</button>
+      <span class="eyebrow">CATÁLOGO</span>
+      <h2 id="productFormTitle">Agregar producto</h2>
+      <form id="productForm" class="form-grid">
+        <input type="hidden" name="id">
+        <label class="wide-field">Nombre del producto<input name="name" required></label>
+        <label>Categoría
+          <select name="category">
+            <option>Losa</option><option>Ropa</option><option>Pisos</option><option>Baños</option><option>Otros</option>
+          </select>
+        </label>
+        <label>Precio en pesos<input name="price" type="number" min="0" step="100" placeholder="Ej. 15000"></label>
+        <label class="wide-field">Descripción<textarea name="description" rows="3" required></textarea></label>
+        <label class="wide-field photo-upload-field">Fotografía del producto
+          <input name="image" id="productImageInput" type="file" accept="image/*">
+          <small>Selecciona una foto desde tu computador. Se optimizará automáticamente antes de guardarla.</small>
+          <span class="image-preview" id="productImagePreview"><span>📷</span><small>Vista previa de la fotografía</small></span>
+        </label>
+        <label class="availability-check wide-field"><input name="available" type="checkbox" checked> Producto disponible</label>
+        <button class="primary-button wide-field">Guardar producto</button>
+      </form>
+    </section>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
